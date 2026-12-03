@@ -5,7 +5,7 @@ version = "0.16.0"
 [info]
 name = "MoreDimensions"
 description = "An API for adding custom dimensions to Minecraft Bedrock Edition, on the server and the client."
-tags = ["library"]
+tags = ["library", "worldgen"]
 logo = "https://raw.githubusercontent.com/LiteLDev/MoreDimensions/develop/docs/logo.png"
 
 # The default variant holds both builds: the server build for Bedrock Dedicated Server and the
